@@ -120,7 +120,7 @@ Authorization: Bearer {token}
       "image": "saksksks",
       "userName": "jane"
     },
-  ]
+  ],
   "labels": [
    {
      "id": 1,
