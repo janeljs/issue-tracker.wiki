@@ -95,6 +95,7 @@ Authorization: Bearer {token}
 - response
 200
 
+---
 
 ### 이슈 생성 페이지 요청
 ```
