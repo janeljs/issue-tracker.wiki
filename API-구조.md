@@ -317,15 +317,15 @@ Authorization: Bearer {token}
   "assignees": [
     {
       "id": 1,
-      isAssigned: true
+      "isAssigned": true
     },
     {
       "id": 2,
-      isAssigned: true
+      "isAssigned": true
     },
     {
       "id": 3,
-      isAssigned: false
+      "isAssigned": false
     }
   ],
 }
