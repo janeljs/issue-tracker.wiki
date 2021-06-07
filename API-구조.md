@@ -172,7 +172,7 @@ Authorization: Bearer {token}
 {
   "title": "이슈 제목",
   "comment": "이슈 내용",
-  "assignees": [1, 2]
+  "assignees": [1, 2],
   "labels": [1, 2, 3],
   "milestone": 1,
 }
@@ -193,7 +193,7 @@ Authorization: Bearer {token}
 - response
 ```json
 {
-  "id": 1
+  "id": 1,
   "title": "FE 이슈트래커 디자인 구현",
   "status": true,
   "createdDate": "2021-06-06 10:10:10",
