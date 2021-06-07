@@ -289,13 +289,13 @@ Authorization: Bearer {token}
       "id": 1,
       "image": "saksksks",
       "userName": "eNoLJ",
-      "isChecked": "true"
+      "isAssigned": "true"
     },
     {
       "id": 2,
       "image": "saksksks",
       "userName": "jane",
-      "isChecked": "false"
+      "isAssigned": "false"
     },
   ]
 }
