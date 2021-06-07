@@ -6,7 +6,7 @@
 #### Class
 - [FE](https://github.com/janeljs/issue-tracker/wiki/%5BFE%5D)
 - [iOS](https://github.com/janeljs/issue-tracker/wiki/%5BiOS%5D)
-- [BE]()
+- [BE](https://github.com/janeljs/issue-tracker/wiki/%5BBE%5D)
 
 #### API
 - [Draft](https://github.com/janeljs/issue-tracker/wiki/API-%EA%B5%AC%EC%A1%B0-1st-draft)
