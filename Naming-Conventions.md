@@ -12,7 +12,7 @@
 
 ## Branch Convention
 
-`{branch header}/{issue number}/{short description}`
+`{FE/BE/iOS}/{branch header}/{short description}`
 
 - branch header rule
   - master : 배포 가능한 상태의 브랜치 -> `team10`, `dev`, `backend`, `frontend`
@@ -22,7 +22,7 @@
   - hotfix : `master`(배포 가능한 상태)에서 긴급하게 수정을 해야할 경우 `master`로부터 분기
   - release : 이번 출시 버전을 준비하는 브랜치, 이번 프로젝트에서는 사용 x
 
-- example : `feature/2/login`
+- example : `FE/feature/login`
 
 ## Commit Convention
 
@@ -40,10 +40,9 @@
     - refactor : 코드 리팩토링에 대한 커밋
     - test : 테스트 코드 수정에 대한 커밋
 
-- example : `feat: Add Card create logic (#12)`
+- example : `feat: (#12) 카드 생성 기능 추가`
 - commit message rule
-  - **제목은 무조건 영어로 작성하도록 한다.**   
-  - 본문은 최대한 상세하게 한글 또는 영어로 작성하도록 한다.
+  - 한글로 작성하도록 한다
 
 ## References
 - https://gmlwjd9405.github.io/2018/05/11/types-of-git-branch.html
