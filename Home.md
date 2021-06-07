@@ -1,1 +1,11 @@
-[FE](https://github.com/janeljs/issue-tracker/wiki/%5BFE%5D)
+#### Team-06
+- [Ground Rule](https://github.com/janeljs/issue-tracker/wiki/Ground-Rule)
+- [Naming Convention](https://github.com/janeljs/issue-tracker/wiki/Naming-Conventions)
+
+#### Class
+- [FE](https://github.com/janeljs/issue-tracker/wiki/%5BFE%5D)
+- [iOS](https://github.com/janeljs/issue-tracker/wiki/%5BiOS%5D)
+- [BE]()
+
+#### API
+- [Draft](https://github.com/janeljs/issue-tracker/wiki/API-%EA%B5%AC%EC%A1%B0-1st-draft)
