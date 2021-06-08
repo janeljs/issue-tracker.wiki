@@ -89,9 +89,11 @@ PATCH /api/issues
 Authorization: Bearer {token}
 ```
 - request body
+```json
 {
   "issueNumbers": [1, 2, 3] 
 }
+```
 - response
 200
 
