@@ -329,10 +329,12 @@ Authorization: Bearer {token}
       "id": 3,
       "isAssigned": false
     }
-  ],
+  ]
 }
 
 ```
+- response
+200
 
 ---
 
