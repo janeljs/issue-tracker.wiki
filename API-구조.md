@@ -385,10 +385,16 @@ Authorization: Bearer {token}
 - request body
 ```json
 {
-  "label" : {
-    "id": 1,
-    "isChecked": true
-  }
+  "labels" : [
+    {
+      "id": 1,
+      "isChecked": true
+    },
+    {
+      "id": 2,
+      "isChecked": false
+    }
+  ]
 }
 ```
 
