@@ -455,7 +455,7 @@ Authorization: Bearer {token}
 ### 코멘트 작성
 
 ```
-POST /api/issues/{issueId}/comment
+POST /api/issues/{issueId}/comments
 ```
 - request header
 ```
