@@ -162,7 +162,7 @@ Authorization: Bearer {token}
 
 ### 이슈 생성
 ```
-GET /api/issues/form
+POST /api/issues/form
 ```
 - request header
 ```
