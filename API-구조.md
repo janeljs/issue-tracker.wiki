@@ -415,7 +415,8 @@ Authorization: Bearer {token}
       "id": 1,
       "title": "be",
       "createdDateTime": "2021-05-15 15:55:20",
-      "progress": 80
+      "openedIssue": 2,
+      "closedIssue": 0,
     },
   ]
 }
