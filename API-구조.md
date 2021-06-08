@@ -550,7 +550,7 @@ Authorization: Bearer {token}
 - request body
 ```json
 {
-  "title": "feature",
+  "name": "feature",
   "description": "기능에 대한 레이블입니다.",
   "colorCode": "#96F879"
 }
@@ -573,7 +573,7 @@ Authorization: Bearer {token}
 - request body
 ```json
 {
-  "title": "feature",
+  "name": "feature",
   "description": "기능에 대한 레이블입니다.",
   "colorCode": "#96F879"
 }
