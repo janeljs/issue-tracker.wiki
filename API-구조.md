@@ -413,7 +413,7 @@ Authorization: Bearer {token}
   "milestones": [
    {
       "id": 1,
-      "name": “be”,
+      "title": "be",
       "createdDateTime": "2021-05-15 15:55:20",
       "progress": 80
     },
