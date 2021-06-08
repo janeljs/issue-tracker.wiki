@@ -28,7 +28,7 @@ status=open
       "id":1,
       "title": "구조 만들기"  (string),
       "author": "eNoLJ",
-      "createdDate": "2021-05-21 15:00" (number),
+      "createdDateTime": "2021-05-21 15:00" (number),
       "commentNumber": 3,
       "assignees": [img, img],
       "labels": ["bug", "documentation"],
@@ -68,7 +68,7 @@ status=close
       "id":1,
       "title": "구조 만들기"  (string),
       "author": "eNoLJ",
-      "createdDate": "2021-05-21 15:00" (number),
+      "createdDateTime": "2021-05-21 15:00" (number),
       "commentNumber": 3,
       "assignees": [img, img],
       "labels": ["bug", "documentation"],
@@ -142,7 +142,7 @@ Authorization: Bearer {token}
      "id": 1,
      "title": "마일스톤 제목",
      "description": "레이블에 대한 설명",
-     "createdDate": "2021-05-15 15:55:20",
+     "createdDateTime": "2021-05-15 15:55:20",
      "openedIssues:": 3,
      "closedIssues:": 1
     },
@@ -150,7 +150,7 @@ Authorization: Bearer {token}
      "id": 2,
      "title": "마일스톤 제목",
      "description": "레이블에 대한 설명",
-     "createdDate": "2021-05-15 15:55:20",
+     "createdDateTime": "2021-05-15 15:55:20",
      "openedIssues:": 3,
      "closedIssues:": 1
     }
@@ -198,13 +198,13 @@ Authorization: Bearer {token}
   "id": 1,
   "title": "FE 이슈트래커 디자인 구현",
   "status": true,
-  "createdDate": "2021-06-06 10:10:10",
+  "createdDateTime": "2021-06-06 10:10:10",
   "comments": [
     {
       "id": 1,
       "userName": "janeljs",
       "comment": "안녕하세요. 주나미 최고", 
-      "createdDate": "2021-06-06 10:10:10",
+      "createdDateTime": "2021-06-06 10:10:10",
       "isOwner": true,
       "isAuthor": false,
     },
@@ -212,7 +212,7 @@ Authorization: Bearer {token}
       "id": 2,
       "userName": "janeljs",
       "comment": "안녕하세요.", 
-      "createdDate": "2021-06-06 10:10:10",
+      "createdDateTime": "2021-06-06 10:10:10",
       "isOwner": true,
       "isAuthor": false,
     }
@@ -247,7 +247,7 @@ Authorization: Bearer {token}
     "id": 1,
     "title": "마일스톤 제목",
     "description": "레이블에 대한 설명",
-    "createdDate": "2021-05-15 15:55:20",
+    "createdDateTime": "2021-05-15 15:55:20",
     "openedIssues:": 3,
     "closedIssues:": 1
   }
@@ -412,7 +412,7 @@ Authorization: Bearer {token}
    {
       "id": 1,
       "name": “be”,
-      "createdDate": "2021-05-15 15:55:20",
+      "createdDateTime": "2021-05-15 15:55:20",
       "progress": 80
     },
   ]
@@ -608,7 +608,7 @@ Authorization: Bearer {token}
      "id": 1,
      "title": "마일스톤 제목",
      "description": "레이블에 대한 설명",
-     "createdDate": "2021-05-15 15:55:20",
+     "createdDateTime": "2021-05-15 15:55:20",
      "openedIssues:": 3,
      "closedIssues:": 1
     },
@@ -616,7 +616,7 @@ Authorization: Bearer {token}
      "id": 2,
      "title": "마스터즈 코스",
      "description": "코드스쿼드 마스터즈 코스",
-     "createdDate": "2021-05-15 15:55:20",
+     "createdDateTime": "2021-05-15 15:55:20",
      "dueDate": "2021-05-15",
      "openedIssues:": 3,
      "closedIssues:": 1
