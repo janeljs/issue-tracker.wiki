@@ -552,7 +552,7 @@ Authorization: Bearer {token}
 {
   "title": "feature",
   "description": "기능에 대한 레이블입니다.",
-  "색상": "#96F879"
+  "colorCode": "#96F879"
 }
 ```
 - response
@@ -575,7 +575,7 @@ Authorization: Bearer {token}
 {
   "title": "feature",
   "description": "기능에 대한 레이블입니다.",
-  "색상": "#96F879"
+  "colorCode": "#96F879"
 }
 ```
 
