@@ -376,7 +376,7 @@ Authorization: Bearer {token}
 ### 이슈의 레이블 편집 
 
 ```
-POST /api/issues/{issueId}/labels
+PATCH /api/issues/{issueId}/labels
 ```
 - request header
 ```
@@ -427,7 +427,7 @@ Authorization: Bearer {token}
 ### 이슈의 마일스톤 편집 
 
 ```
-POST /api/issues/{issueId}/milestones
+PATCH /api/issues/{issueId}/milestones
 ```
 - request header
 ```
