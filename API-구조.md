@@ -313,7 +313,7 @@ PATCH /api/issues/{issueId}/assignees
 ```
 Authorization: Bearer {token}
 ```
-- response body
+- request body
 ```json
 {
   "assignees": [
