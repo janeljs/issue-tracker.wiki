@@ -1,6 +1,14 @@
 ### 뷰컨트롤러 구조
 <img width="981" alt="스크린샷 2021-06-07 오후 10 12 57" src="https://user-images.githubusercontent.com/74946802/121022775-9ff0f280-c7dd-11eb-9e9e-a91207de6f6e.png">
 
+### 라이브러리
+- RxSwift
+- RxCocoa
+- RxGesture
+- RxDataSources
+- NSObject+Rx
+- Alamofire
+
 #### Step1. 로그인 뷰 컨트롤러
 - [x] 로그인 화면
 - [x] github OAuth
