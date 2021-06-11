@@ -22,6 +22,9 @@
 - [ ] 필터 기능
 
 ### 실행화면(진행상황)
-<img src="https://user-images.githubusercontent.com/74946802/121653064-43d8e780-cad7-11eb-80a7-ce8d136c92c4.png" width="290" height="600"> <img src="https://user-images.githubusercontent.com/74946802/121653072-463b4180-cad7-11eb-842f-c26a3bf35b87.png" width="290" height="600">
+<img src="https://user-images.githubusercontent.com/74946802/121653064-43d8e780-cad7-11eb-80a7-ce8d136c92c4.png" width="290" height="600"> 
+<img src="https://user-images.githubusercontent.com/74946802/121657115-142bde80-cadb-11eb-9a77-5a0dc354c656.png" width="290" height="600"> 
+<img src="https://user-images.githubusercontent.com/74946802/121657120-168e3880-cadb-11eb-8f40-d7784bd0bbe8.png" width="290" height="600"> 
+<img src="https://user-images.githubusercontent.com/74946802/121653072-463b4180-cad7-11eb-842f-c26a3bf35b87.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/121654694-f52c4d00-cad8-11eb-959f-800deec76342.png" width="290" height="600"> <img src="https://user-images.githubusercontent.com/74946802/121653079-476c6e80-cad7-11eb-8fd2-39db25225691.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/121653329-8bf80a00-cad7-11eb-92dc-0f0c2affecb2.png" width="290" height="600">
