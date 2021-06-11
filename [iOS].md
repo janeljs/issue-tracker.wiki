@@ -14,6 +14,7 @@
 - [x] label 스텍뷰
 - [x] SearchController
 - [x] filter button
+- [x] 화면 당기면 SearchController 보이게 구현
 
 #### Step3. 필터 뷰 컨트롤러
 - [x] 필터 화면
