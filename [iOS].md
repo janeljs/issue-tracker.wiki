@@ -9,6 +9,12 @@
 - NSObject+Rx
 - Alamofire
 
+### AutoLayout 확인
+- iPod touch
+- iPhone SE 
+- iPhone 8,
+- iPhone 12
+
 #### Step1. 로그인 뷰 컨트롤러
 - [x] 로그인 화면
 - [x] github OAuth
