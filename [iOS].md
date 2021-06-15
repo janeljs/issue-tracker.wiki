@@ -35,6 +35,12 @@
 - [x] selected/deselected
 - [ ] 필터 기능
 
+#### Step4. 필터 디테일 컨트롤러
+- [x] UI 구현
+- [x] NewIssue/EditIssue 분리 구현
+- [ ] 저장 버튼 기능구현
+- [ ] 마크 다운 미리보기 기능구현
+
 ### 실행화면(진행상황)
 <img src="https://user-images.githubusercontent.com/74946802/121653064-43d8e780-cad7-11eb-80a7-ce8d136c92c4.png" width="290" height="600"> 
 <img src="https://user-images.githubusercontent.com/74946802/121657115-142bde80-cadb-11eb-9a77-5a0dc354c656.png" width="290" height="600"> 
