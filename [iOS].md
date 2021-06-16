@@ -48,6 +48,7 @@
 #### Step4. 새로운 이슈 생성
 - [x] UI 구현
 - [ ] 저장 버튼 기능구현
+- [ ] 추가정보 추가하기 버튼(다형성 구현)
 - [x] 마크 다운 미리보기 기능구현
 #### 진행상황 (미리보기 누르면 마크다운으로 뷰 그리기)
 <img src="https://user-images.githubusercontent.com/74946802/122221793-99a0fb80-ceec-11eb-901a-fdd5f147cf5a.png" width="290" height="600">
