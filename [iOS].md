@@ -21,7 +21,7 @@
 - [ ] Apple OAuth
 - [ ] 일반 로그인
 - [ ] 회원가입
-#### 진행상황
+#### 진행상황 (로그인 후 -> 대기화면 -> 이슈리스트로 넘어감)
 <img src="https://user-images.githubusercontent.com/74946802/121653064-43d8e780-cad7-11eb-80a7-ce8d136c92c4.png" width="290" height="600"> 
 <img src="https://user-images.githubusercontent.com/74946802/121657115-142bde80-cadb-11eb-9a77-5a0dc354c656.png" width="290" height="600"> 
 <img src="https://user-images.githubusercontent.com/74946802/121657120-168e3880-cadb-11eb-8f40-d7784bd0bbe8.png" width="290" height="600"> 
@@ -33,7 +33,7 @@
 - [x] SearchController
 - [x] filter button
 - [x] 화면 당기면 SearchController 보이게 구현
-#### 진행상황
+#### 진행상황 (API에서 Open 이슈 받아와서 뷰 그리기)
 <img src="https://user-images.githubusercontent.com/74946802/121769394-523e0680-cb9e-11eb-9b8b-4c2f819bda3a.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/121769400-5538f700-cb9e-11eb-8bcb-36de558d7651.png" width="290" height="600"> 
 
@@ -41,7 +41,7 @@
 - [x] 필터 화면
 - [x] selected/deselected
 - [x] 필터 기능
-#### 진행상황
+#### 진행상황 (M2 누르고 저장 누르면 milestone M2만 필터된 상황)
 <img src="https://user-images.githubusercontent.com/74946802/122221781-960d7480-ceec-11eb-9b89-940a8aa7dba5.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122221790-986fce80-ceec-11eb-868a-b6dc94ca9916.png" width="290" height="600">
 
@@ -49,6 +49,6 @@
 - [x] UI 구현
 - [ ] 저장 버튼 기능구현
 - [x] 마크 다운 미리보기 기능구현
-#### 진행상황
+#### 진행상황 (미리보기 누르면 마크다운으로 뷰 그리기)
 <img src="https://user-images.githubusercontent.com/74946802/122221793-99a0fb80-ceec-11eb-901a-fdd5f147cf5a.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122221796-9a399200-ceec-11eb-9233-d77b3567f9a3.png" width="290" height="600">
