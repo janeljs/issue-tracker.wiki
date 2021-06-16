@@ -45,6 +45,7 @@
 <img src="https://user-images.githubusercontent.com/74946802/121657115-142bde80-cadb-11eb-9a77-5a0dc354c656.png" width="290" height="600"> 
 <img src="https://user-images.githubusercontent.com/74946802/121657120-168e3880-cadb-11eb-8f40-d7784bd0bbe8.png" width="290" height="600"> 
 <img src="https://user-images.githubusercontent.com/74946802/121769394-523e0680-cb9e-11eb-9b8b-4c2f819bda3a.png" width="290" height="600">
-<img src="https://user-images.githubusercontent.com/74946802/121769400-5538f700-cb9e-11eb-8bcb-36de558d7651.png" width="290" height="600"> <img src="https://user-images.githubusercontent.com/74946802/121653079-476c6e80-cad7-11eb-8fd2-39db25225691.png" width="290" height="600">
-<img src="https://user-images.githubusercontent.com/74946802/121653329-8bf80a00-cad7-11eb-92dc-0f0c2affecb2.png" width="290" height="600">
-<img src="https://user-images.githubusercontent.com/74946802/122009854-78111880-cdf5-11eb-8ade-718e2bf79b22.png" width="290" height="600">
+<img src="https://user-images.githubusercontent.com/74946802/121769400-5538f700-cb9e-11eb-8bcb-36de558d7651.png" width="290" height="600"> <img src="https://user-images.githubusercontent.com/74946802/122221781-960d7480-ceec-11eb-9b89-940a8aa7dba5.png" width="290" height="600">
+<img src="https://user-images.githubusercontent.com/74946802/122221790-986fce80-ceec-11eb-868a-b6dc94ca9916.png" width="290" height="600">
+<img src="https://user-images.githubusercontent.com/74946802/122221793-99a0fb80-ceec-11eb-901a-fdd5f147cf5a.png" width="290" height="600">
+<img src="https://user-images.githubusercontent.com/74946802/122221796-9a399200-ceec-11eb-9233-d77b3567f9a3.png" width="290" height="600">
