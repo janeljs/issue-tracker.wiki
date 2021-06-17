@@ -33,6 +33,7 @@
 - [x] SearchController
 - [x] filter button
 - [x] 화면 당기면 SearchController 보이게 구현
+- [ ] 이슈 클릭하면 디테일 뷰컨트롤러로 이동 구현
 #### 진행상황 (API에서 Open 이슈 받아와서 뷰 그리기)
 <img src="https://user-images.githubusercontent.com/74946802/121769394-523e0680-cb9e-11eb-9b8b-4c2f819bda3a.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/121769400-5538f700-cb9e-11eb-8bcb-36de558d7651.png" width="290" height="600"> 
