@@ -1,4 +1,4 @@
-## 뷰컨트롤러 흐름
+### 뷰컨트롤러 흐름
 > 앱 구조를 설계하기 위해 뷰컨트롤러의 흐름을 먼저 생각해봤다.
 <img width="981" alt="스크린샷 2021-06-07 오후 10 12 57" src="https://user-images.githubusercontent.com/74946802/121022775-9ff0f280-c7dd-11eb-9e9e-a91207de6f6e.png">
 
