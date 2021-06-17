@@ -114,9 +114,9 @@ OAuth2 github 로그인 구현 완료
 
 ```
 (1).label의 text길이에 따라, 각 Issue에 할당된 label의 count에 따라 StackView 안에서 dynamic width를 어떻게 처리해야할까?
--> peddingView(배경색과 같은 UIView)를 넣어줘서 처리하면 쉽게 처리 가능
+   -> peddingView(배경색과 같은 UIView)를 넣어줘서 처리하면 쉽게 처리 가능
 (2). 화면을 당겼을 때 Title과 회색선(UIView) 사이에 SearchController를 넣으면 Constraint는 어떻게 조정하는가?
--> NavigationController를 이용하면 쉽게 처리 가능하며, 간단한 설정을 통해 navigationItem과 line을 보이지 않게 처리 가능
+   -> NavigationController를 이용하면 쉽게 처리 가능하며, 간단한 설정을 통해 navigationItem과 line을 보이지 않게 처리 가능
 ```
 
 #### Step3. 필터 뷰 컨트롤러
