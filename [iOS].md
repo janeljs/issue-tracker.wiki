@@ -108,17 +108,30 @@ OAuth2 github 로그인 구현 완료
 - [x] 이슈 클릭하면 디테일 뷰컨트롤러로 이동 구현
 - [ ] Selection
 - [ ] Slide Delete/Close
-#### 진행상황 (API에서 Open 이슈 받아와서 뷰 그리기)
+> 진행상황 (API에서 Open 이슈 받아와서 뷰 그리기)
 <img src="https://user-images.githubusercontent.com/74946802/121769394-523e0680-cb9e-11eb-9b8b-4c2f819bda3a.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/121769400-5538f700-cb9e-11eb-8bcb-36de558d7651.png" width="290" height="600"> 
+
+```
+(1).label의 text길이에 따라, 각 Issue에 할당된 label의 count에 따라 StackView 안에서 dynamic width를 어떻게 처리해야할까?
+-> peddingView(배경색과 같은 UIView)를 넣어줘서 처리하면 쉽게 처리 가능
+(2). 화면을 당겼을 때 Title과 회색선(UIView) 사이에 SearchController를 넣으면 Constraint는 어떻게 조정하는가?
+-> NavigationController를 이용하면 쉽게 처리 가능하며, 간단한 설정을 통해 navigationItem과 line을 보이지 않게 처리 가능
+```
 
 #### Step3. 필터 뷰 컨트롤러
 - [x] 필터 화면
 - [x] selected/deselected
 - [x] 필터 기능
-#### 진행상황 (M2 누르고 저장 누르면 milestone M2만 필터된 상황)
+> 진행상황 (M2 누르고 저장 누르면 milestone M2만 필터된 상황)
 <img src="https://user-images.githubusercontent.com/74946802/122221781-960d7480-ceec-11eb-9b89-940a8aa7dba5.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122221790-986fce80-ceec-11eb-868a-b6dc94ca9916.png" width="290" height="600">
+
+```
+(1). FilterViewController에서 선택한 데이터를 어떻게 이전 ViewController로 전달할 수 있는가?
+-> Delegate패턴을 통해 처리
+(1-1). 그렇다면 왜 Delegate Pattern인가?
+```
 
 #### Step4. 새로운 이슈 생성
 - [x] UI 구현
