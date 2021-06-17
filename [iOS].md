@@ -90,7 +90,8 @@ SPM은 왜 언급을 안하냐면... 버그도 많고 라이브러리 지원도 
 > 진행상황 (로그인 후 -> 대기화면 -> 이슈리스트로 넘어감)
 <img src="https://user-images.githubusercontent.com/74946802/121653064-43d8e780-cad7-11eb-80a7-ce8d136c92c4.png" width="290" height="600"> 
 <img src="https://user-images.githubusercontent.com/74946802/121657115-142bde80-cadb-11eb-9a77-5a0dc354c656.png" width="290" height="600"> 
-<img src="https://user-images.githubusercontent.com/74946802/121657120-168e3880-cadb-11eb-8f40-d7784bd0bbe8.png" width="290" height="600"> 
+<img src="https://user-images.githubusercontent.com/74946802/121657120-168e3880-cadb-11eb-8f40-d7784bd0bbe8.png" width="290" height="600">
+ 
 ```
 OAuth2 github 로그인 구현 완료
 서버에서 200코드 받아서 로그인 처리 완료될 때까지 대기화면 상태
