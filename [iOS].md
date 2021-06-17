@@ -1,3 +1,4 @@
+## 설계
 ### 뷰컨트롤러 흐름
 > 앱 구조를 설계하기 위해 뷰컨트롤러의 흐름을 먼저 생각해봤다.
 <img width="981" alt="스크린샷 2021-06-07 오후 10 12 57" src="https://user-images.githubusercontent.com/74946802/121022775-9ff0f280-c7dd-11eb-9e9e-a91207de6f6e.png">
@@ -73,7 +74,7 @@ CocoaPods은 설정도 간편하고 지원하는 라이브러리도 많기 때�
 설정에 있어서 시간이 조금 더 걸리겠지만, 탈워크스페이스는 iOS개발자에게 가장 큰 축복 중에 하나가 아닌가?
 SPM은 왜 언급을 안하냐면... 버그도 많고 라이브러리 지원도 안되고... 솔직히 아직 쓸 수 있는 단계는 아닌 것 같다.
 ```
-
+## 구현
 ### AutoLayout 확인 (UI 및 Constraints Conflict 여부)
 - iPod touch
 - iPhone SE 
