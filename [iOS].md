@@ -108,8 +108,6 @@ OAuth2 github 로그인 구현 완료
 - [ ] Slide Delete/Close
 > 진행상황 (Open상태인 Issue API요청하여 View 그려주기)
 <img src="https://user-images.githubusercontent.com/74946802/122524645-5b721c00-d053-11eb-818d-da87c4de3316.gif" width="290" height="600">
-<img src="https://user-images.githubusercontent.com/74946802/121769394-523e0680-cb9e-11eb-9b8b-4c2f819bda3a.png" width="290" height="600">
-<img src="https://user-images.githubusercontent.com/74946802/121769400-5538f700-cb9e-11eb-8bcb-36de558d7651.png" width="290" height="600"> 
 
 ```
 (1).label의 text길이에 따라, 각 Issue에 할당된 label의 count에 따라 StackView 안에서 dynamic width를 어떻게 처리해야할까?
