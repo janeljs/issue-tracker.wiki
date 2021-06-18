@@ -77,7 +77,7 @@ jobs:
 
 ## 배포 스크립트
 ### deploy.sh
-```yml
+```bash
 #!/usr/bin/env bash
 REPOSITORY=/home/ubuntu/issue-tracker
 cd $REPOSITORY
