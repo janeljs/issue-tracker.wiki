@@ -151,3 +151,11 @@ OAuth2 github 로그인 구현 완료
 > 진행상황 (미리보기 누르면 마크다운으로 뷰 그리기)
 <img src="https://user-images.githubusercontent.com/74946802/122221793-99a0fb80-ceec-11eb-901a-fdd5f147cf5a.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122221796-9a399200-ceec-11eb-9233-d77b3567f9a3.png" width="290" height="600">
+
+#### Step5. 추가정보 선택
+- [x] UI 구현
+- [x] 버튼에 따라 다른 정보 bind
+- [ ] 저장 버튼 기능구현
+> 진행상황 (어떤 버튼을 누르냐에 따라 저장 가능한 추가 정보 뷰 그리기)
+<img src="https://user-images.githubusercontent.com/74946802/122520935-34195000-d04f-11eb-97d8-989cfc464c5a.png" width="290" height="600">
+<img src="https://user-images.githubusercontent.com/74946802/122520944-35e31380-d04f-11eb-811a-deb3234b528a.png" width="290" height="600">
