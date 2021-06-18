@@ -156,9 +156,11 @@ OAuth2 github 로그인 구현 완료
 - [x] UI 구현
 - [x] 버튼에 따라 다른 정보 bind
 - [ ] 저장 버튼 기능구현
+- [ ] 선택/비선택 정보 구분
 > 진행상황 (어떤 버튼을 누르냐에 따라 저장 가능한 추가 정보 뷰 그리기)
 <img src="https://user-images.githubusercontent.com/74946802/122520935-34195000-d04f-11eb-97d8-989cfc464c5a.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122520944-35e31380-d04f-11eb-811a-deb3234b528a.png" width="290" height="600">
+
 ```
 Button Status에 따라 서버에 다른 API 요청하여 Data를 View에 Bind
 ```
