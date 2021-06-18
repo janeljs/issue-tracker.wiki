@@ -82,26 +82,26 @@
 ```json
 {
     "milestone": [
-    {
-        "id": 1,
-        "title": "M1",
-        "description": "M1 마일스톤에 대한 설명",
-        "createdDateTime": "2021-06-18T05:31:36",
-        "dueDate": "2021-06-21",
-        "openedIssueCount": 1,
-        "closedIssueCount": 0,
-        "checked": true
-    },
-    {
-        "id": 2,
-        "title": "M2",
-        "description": "M2 마일스톤에 대한 설명",
-        "createdDateTime": "2021-06-18T05:31:36",
-        "dueDate": "2021-06-21",
-        "openedIssueCount": 1,
-        "closedIssueCount": 0,
-        "checked": false
-    }
+       {
+            "id": 1,
+            "title": "M1",
+            "description": "M1 마일스톤에 대한 설명",
+            "createdDateTime": "2021-06-18T05:31:36",
+            "dueDate": "2021-06-21",
+            "openedIssueCount": 1,
+            "closedIssueCount": 0,
+            "checked": true
+        },
+        {
+            "id": 2,
+            "title": "M2",
+            "description": "M2 마일스톤에 대한 설명",
+            "createdDateTime": "2021-06-18T05:31:36",
+            "dueDate": "2021-06-21",
+            "openedIssueCount": 1,
+            "closedIssueCount": 0,
+            "checked": false
+        }
     ]
 }
 ```
