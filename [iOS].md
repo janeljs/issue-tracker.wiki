@@ -121,7 +121,7 @@ OAuth2 github 로그인 구현 완료
 - [x] selected/deselected
 - [x] 필터 기능
 > 진행상황 (M2 누르고 저장 누르면 milestone M2만 필터된 상황)
-<img src="https://user-images.githubusercontent.com/74946802/122524657-5dd47600-d053-11eb-8ee5-31cd7e6b2770.gif" width="290" height="600">
+<img src="https://user-images.githubusercontent.com/74946802/122525442-329e5680-d054-11eb-8f03-2136d272cd20.gif" width="290" height="600">
 
 ```
 (1). FilterViewController에서 선택한 데이터를 어떻게 이전 ViewController로 전달할 수 있는가?
