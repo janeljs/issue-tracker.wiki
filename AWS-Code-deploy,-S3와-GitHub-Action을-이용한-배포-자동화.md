@@ -1,1 +1,89 @@
-# Github action
+## GitHub Action 스크립트
+### main.yml
+```yml
+# This is a basic workflow to help you get started with Actions
+
+name: issue-tracker
+
+# Controls when the action will run. 
+on:
+  # Triggers the workflow on push or pull request events but only for the team-06 branch
+  push:
+    branches: [ BE-dev ]
+  pull_request:
+    branches: [ BE-dev ]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+env: 
+  APPLICATION_NAME: issue-tracker-code-deploy
+  S3_BUCKET_NAME: issue-tracker-jane-eno 
+  PROJECT_NAME: issue-tracker
+  DEPLOY_GROUP: issue-tracker-deploy-group
+  DEPLOY_CONFIG: CodeDeployDefault.AllAtOnce
+
+# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+jobs:
+  # This workflow contains a single job called "build"
+  build:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-20.04
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v2
+
+      - name: Set up JDK 1.8 
+        uses: actions/setup-java@v1 
+        with: 
+          java-version: 1.8 
+      
+      - name: Set property
+        run: echo ${{ secrets.JASYPT_PASSWORD }} >> application.properties
+        shell: bash
+        working-directory: ./BE/src/main/resources
+          
+      - name: Grant execute permission for gradlew 
+        run: chmod +x gradlew 
+        shell: bash 
+        working-directory: ./BE
+        
+      - name: Build with Gradle 
+        run: ./gradlew bootjar -x test
+        shell: bash
+        working-directory: ./BE
+        
+      - name: Make zip file
+        run: zip -qq -r ./$GITHUB_SHA.zip .
+        shell: bash
+        working-directory: ./BE
+        
+      - name: Configure AWS credentials 
+        uses: aws-actions/configure-aws-credentials@v1 
+        with: 
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }} 
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }} 
+          aws-region: ap-northeast-2
+        
+      - name: Upload to S3 
+        run: aws s3 cp --region ap-northeast-2 ./$GITHUB_SHA.zip s3://$S3_BUCKET_NAME/$PROJECT_NAME/$GITHUB_SHA.zip
+        working-directory: ./BE
+      
+      - name: Code Deploy
+        run: aws deploy create-deployment --application-name $APPLICATION_NAME --deployment-config-name $DEPLOY_CONFIG --deployment-group-name $DEPLOY_GROUP --s3-location bucket=$S3_BUCKET_NAME,bundleType=zip,key=$PROJECT_NAME/$GITHUB_SHA.zip
+```
+
+## 배포 스크립트
+### deploy.sh
+```yml
+#!/usr/bin/env bash
+REPOSITORY=/home/ubuntu/issue-tracker
+cd $REPOSITORY
+JAR_NAME=$(ls $REPOSITORY/build/libs | grep '.jar' | tail -n 1)
+JAR_PATH=$REPOSITORY/build/libs/$JAR_NAME
+fuser -k 8080/tcp
+#nohup java -jar $JAR_PATH > /dev/null 2> /dev/null < /dev/null &
+nohup java -jar $JAR_PATH >> /home/ubuntu/deploy.log 2>&1 &
+```
