@@ -107,6 +107,7 @@ OAuth2 github 로그인 구현 완료
 - [ ] Selection
 - [ ] Slide Delete/Close
 > 진행상황 (Open상태인 Issue API요청하여 View 그려주기)
+<img src="https://user-images.githubusercontent.com/74946802/122524645-5b721c00-d053-11eb-818d-da87c4de3316.gif" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/121769394-523e0680-cb9e-11eb-9b8b-4c2f819bda3a.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/121769400-5538f700-cb9e-11eb-8bcb-36de558d7651.png" width="290" height="600"> 
 
@@ -122,6 +123,7 @@ OAuth2 github 로그인 구현 완료
 - [x] selected/deselected
 - [x] 필터 기능
 > 진행상황 (M2 누르고 저장 누르면 milestone M2만 필터된 상황)
+<img src="https://user-images.githubusercontent.com/74946802/122524657-5dd47600-d053-11eb-8ee5-31cd7e6b2770.gif" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122221781-960d7480-ceec-11eb-9b89-940a8aa7dba5.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122221790-986fce80-ceec-11eb-868a-b6dc94ca9916.png" width="290" height="600">
 
@@ -147,6 +149,7 @@ OAuth2 github 로그인 구현 완료
 - [ ] UIMenuController 사진 넣기
 - [ ] 추가정보 뷰컨트롤러
 > 진행상황 (미리보기 누르면 마크다운으로 뷰 그리기)
+<img src="https://user-images.githubusercontent.com/74946802/122524665-5f9e3980-d053-11eb-9f12-17e41b9446c8.gif" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122221793-99a0fb80-ceec-11eb-901a-fdd5f147cf5a.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122221796-9a399200-ceec-11eb-9233-d77b3567f9a3.png" width="290" height="600">
 
@@ -156,6 +159,7 @@ OAuth2 github 로그인 구현 완료
 - [ ] 저장 버튼 기능구현
 - [ ] 선택/비선택 정보 구분
 > 진행상황 (어떤 버튼을 누르냐에 따라 저장 가능한 추가 정보 뷰 그리기)
+<img src="https://user-images.githubusercontent.com/74946802/122524669-6167fd00-d053-11eb-97df-6012cc9b662f.gif" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122520935-34195000-d04f-11eb-97d8-989cfc464c5a.png" width="290" height="600">
 <img src="https://user-images.githubusercontent.com/74946802/122520944-35e31380-d04f-11eb-811a-deb3234b528a.png" width="290" height="600">
 
