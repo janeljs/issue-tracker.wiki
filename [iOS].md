@@ -158,3 +158,6 @@ OAuth2 github 로그인 구현 완료
 ```
 Button Status에 따라 서버에 다른 API 요청하여 Data를 View에 Bind
 ```
+
+### 테스트 코드
+> TDD의 중요성에 대한 고찰 
