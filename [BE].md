@@ -11,7 +11,7 @@
 - [포스트맨 API 문서](https://documenter.getpostman.com/view/14946697/TzecDQj4)
 
 ## 데이터베이스 구조
-- [스키마](https://github.com/janeljs/issue-tracker/wiki/%5BBE%5D)
+- [스키마](https://github.com/janeljs/issue-tracker/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84)
 
 ## VPC
 - [VPC 설정](https://github.com/janeljs/issue-tracker/wiki/AWS-VPC)
