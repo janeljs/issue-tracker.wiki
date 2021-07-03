@@ -1,4 +1,3 @@
-# BE
 ## 기술 스택
 - Java
 - Spring boot, Spring Data JPA, Querydsl
