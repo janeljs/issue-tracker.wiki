@@ -9,4 +9,4 @@
 
 #### API
 - [1st draft](https://github.com/janeljs/issue-tracker/wiki/API-%EA%B5%AC%EC%A1%B0)
-- [Postman API documentation](https://documenter.getpostman.com/view/11926984/TzY7dtBd)
+- [Postman API documentation](https://documenter.getpostman.com/view/14946697/TzecDQj4)
