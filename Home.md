@@ -1,7 +1,6 @@
 #### Team-06
-- [Ground Rule](https://github.com/janeljs/issue-tracker/wiki/Ground-Rule)
-- [Naming Convention](https://github.com/janeljs/issue-tracker/wiki/Naming-Conventions)
-- [Discussion](https://github.com/janeljs/issue-tracker/wiki/%EC%A3%BC%EC%B0%A8%EB%B3%84-%ED%9A%8C%EA%B3%A0%ED%8C%90)
+- [네이밍 컨벤션](https://github.com/janeljs/issue-tracker/wiki/Naming-Conventions)
+- [프로젝트 회고](https://github.com/janeljs/issue-tracker/wiki/%EC%A3%BC%EC%B0%A8%EB%B3%84-%ED%9A%8C%EA%B3%A0%ED%8C%90)
 
 #### Class
 - [FE](https://github.com/janeljs/issue-tracker/wiki/%5BFE%5D)
