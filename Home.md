@@ -8,4 +8,4 @@
 - [BE](https://github.com/janeljs/issue-tracker/wiki/%5BBE%5D)
 
 #### API
-- [Postman API documentation](https://documenter.getpostman.com/view/14946697/TzecDQj4)
+- [Postman API 문서](https://documenter.getpostman.com/view/14946697/TzecDQj4)
