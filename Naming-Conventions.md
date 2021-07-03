@@ -1,5 +1,3 @@
-# Naming Conventions
-
 ## Issue Convention
 
 `[FE|BE|iOS] {요구사항 제목 or 구현할 기능의 제목}`
