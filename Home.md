@@ -1,11 +1,11 @@
-#### Team-06
+### Team-06
 - [네이밍 컨벤션](https://github.com/janeljs/issue-tracker/wiki/Naming-Conventions)
 - [프로젝트 회고](https://github.com/janeljs/issue-tracker/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
-#### Class
+### Class
 - [FE](https://github.com/janeljs/issue-tracker/wiki/%5BFE%5D)
 - [iOS](https://github.com/janeljs/issue-tracker/wiki/%5BiOS%5D)
 - [BE](https://github.com/janeljs/issue-tracker/wiki/%5BBE%5D)
 
-#### API
+### API
 - [Postman API 문서](https://documenter.getpostman.com/view/14946697/TzecDQj4)
