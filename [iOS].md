@@ -75,6 +75,11 @@ CocoaPods은 설정도 간편하고 지원하는 라이브러리도 많기 때�
 SPM은 왜 언급을 안하냐면... 버그도 많고 라이브러리 지원도 안되고... 솔직히 아직 쓸 수 있는 단계는 아닌 것 같다.
 ```
 ## 구현
+> 기능구현 중지(06.21)
+- Issue탭까지 주요 기능 구현 완료 => Milestone/Label은 기능구현 코드가 비슷하기 때문에 구현 중지
+- Test코드 작성, Refactoring, 구조 개선 등에 집중 예정
+- 세부 내용은 위 링크 통해서 확인 가능
+
 ### AutoLayout 확인 (UI 및 Constraints Conflict 여부)
 - iPod touch
 - iPhone SE 
